@@ -1,8 +1,8 @@
 Welcome to the ckad_resources wiki!
 
 ### Kubectl commands and shortcut alias
-`alias kl="kubectl"`
-`alias kldr="kubectl --dry-run=client -o yaml"`
+* `alias kl="kubectl"`
+* `alias kldr="kubectl --dry-run=client -o yaml"`
 ### Helm Resources and tutorial list for CKAD exam
 * https://ibm.github.io/helm101/Lab0/
 * https://www.tutorialworks.com/helm-cheatsheet/#finding-and-viewing-charts
