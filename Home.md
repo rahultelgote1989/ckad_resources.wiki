@@ -8,3 +8,7 @@ Welcome to the ckad_resources wiki!
 * https://www.tutorialworks.com/helm-cheatsheet/#finding-and-viewing-charts
 * https://getbetterdevops.io/helm-quickstart-tutorial/
 * https://medium.com/bb-tutorials-and-thoughts/how-to-get-started-with-helm-b3babb30611f
+
+### Docker exercises
+* https://www.cyberithub.com/40-ultimate-docker-commands-with-examples-cheat-sheet/
+
