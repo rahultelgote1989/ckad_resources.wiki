@@ -11,4 +11,7 @@ Welcome to the ckad_resources wiki!
 
 ### Docker exercises
 * https://www.cyberithub.com/40-ultimate-docker-commands-with-examples-cheat-sheet/
+* https://linuxhandbook.com/essential-docker-commands/
+* https://linuxhandbook.com/container-lifecycle-docker-commands/#now-lets-look-at-the-docker-container-lifecycle
+
 
